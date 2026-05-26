@@ -1,0 +1,14 @@
+POST http://localhost:3000/comentarios/2
+Content-Type: application/json
+
+{
+    "autor": "Humberto",
+    "conteudo": "sabe mt mlk"
+}
+ 
+### Listar comentarios
+GET http://localhost:3000/comentarios/2
+
+### cutir posts
+POST http://localhost:3000/likes/2
+

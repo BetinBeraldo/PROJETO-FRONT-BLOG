@@ -1,0 +1,22 @@
+
+POST http://localhost:3000/posts
+Content-Type: application/json
+
+{
+  "autor": "Humberto",
+  "conteudo": "carlos Prates top1 dos meio médios"
+}
+
+
+
+### listar posts 
+GET http://localhost:3000/posts
+
+###
+
+GET http://localhost:3000/posts/2
+
+### Deletar post
+DELETE http://localhost:3000/posts/2
+
+
